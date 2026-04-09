@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="auth-section" style="align-items: flex-start; padding: 3rem 2rem;">
+    <div style="max-width: 760px; margin: 0 auto; width: 100%;">
+
+        <h1 style="font-family: var(--font-display); font-size: 2.5rem; color: var(--ink); margin-bottom: 0.5rem;">Privacy Policy</h1>
+        <p style="color: var(--ink-muted); font-size: 0.9rem; margin-bottom: 3rem;">Last updated: April 2026</p>
+
+        <div style="display: flex; flex-direction: column; gap: 2.5rem;">
+
+            <div>
+                <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--ink); margin-bottom: 0.75rem;">1. Data We Collect</h2>
+                <p style="color: var(--ink-muted); line-height: 1.8;">When you create an account with Spendly, we collect basic information such as your name and email address. When you use the app, we store the expense records you create — including amounts, categories, dates, and descriptions. We do not collect payment information, government IDs, or any sensitive financial credentials.</p>
+            </div>
+
+            <div>
+                <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--ink); margin-bottom: 0.75rem;">2. How We Use Your Data</h2>
+                <p style="color: var(--ink-muted); line-height: 1.8;">Your data is used solely to provide you with the expense tracking service — displaying your records, generating summaries, and enabling filters. We do not use your data for advertising, profiling, or any purpose beyond delivering the core functionality of Spendly. We will never sell your data to third parties.</p>
+            </div>
+
+            <div>
+                <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--ink); margin-bottom: 0.75rem;">3. Data Storage</h2>
+                <p style="color: var(--ink-muted); line-height: 1.8;">Your data is stored in a secure database accessible only to your account. We take reasonable technical precautions to protect your data from unauthorised access. However, no system is completely secure, and we cannot guarantee absolute protection. You may request deletion of your account and all associated data at any time.</p>
+            </div>
+
+            <div>
+                <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--ink); margin-bottom: 0.75rem;">4. Third Party Services</h2>
+                <p style="color: var(--ink-muted); line-height: 1.8;">Spendly uses Google Fonts to load typography (DM Sans and DM Serif Display). This means your browser makes a request to Google's servers when you visit the app. No personal expense data is shared with Google or any other third-party service. We do not use analytics tools, advertising networks, or external tracking scripts.</p>
+            </div>
+
+            <div>
+                <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--ink); margin-bottom: 0.75rem;">5. Contact Us</h2>
+                <p style="color: var(--ink-muted); line-height: 1.8;">If you have any questions about this Privacy Policy or how your data is handled, please reach out to us. We are committed to addressing your concerns and ensuring your data is treated with care. You can contact us through the support section of the application.</p>
+            </div>
+
+        </div>
+
+        <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+            <a href="{{ url_for('landing') }}" style="color: var(--accent); font-size: 0.9rem; font-weight: 500;">← Back to home</a>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
